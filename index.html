@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#11130f" />
+  <title>MYTH — The Fallen Lords | Web Prototype</title>
+</head>
+<body>
+  <div id="game">
+    <canvas id="scene"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="sigil">✣</span><span>MYTH <small>THE FALLEN LORDS</small></span></div>
+      <div class="mission"><span>MISSION 01</span><b>THE GATHERING</b></div>
+      <div class="status"><i></i> BATTLEFIELD SIMULATION</div>
+    </header>
+    <aside class="left-panel">
+      <div class="panel-heading">YOUR COMPANY <span id="army-count">08</span></div>
+      <div id="roster" class="roster"></div>
+      <div class="panel-foot">SELECT UNITS · ISSUE ORDERS</div>
+    </aside>
+    <div class="objective"><span class="objective-mark">◆</span><div><small>OBJECTIVE</small><b>DEFEAT THE DARK</b><p>Eliminate all hostile forces.</p></div></div>
+    <div class="commandbar">
+      <button data-command="move" class="active"><span>↗</span> MOVE <kbd>M</kbd></button>
+      <button data-command="attack"><span>⚔</span> ATTACK <kbd>A</kbd></button>
+      <button data-command="hold"><span>⊙</span> HOLD <kbd>H</kbd></button>
+      <div class="divider"></div>
+      <button id="pause"><span>Ⅱ</span> PAUSE <kbd>SPACE</kbd></button>
+      <button id="reset"><span>↻</span> RESET</button>
+    </div>
+    <div class="bottom-left"><span class="legend friendly"></span> LIGHT <span class="legend hostile"></span> DARK <span class="hint">LEFT CLICK SELECT · SHIFT ADD · RIGHT CLICK ORDER · DRAG BOX SELECT</span></div>
+    <div id="toast" class="toast">THE COMPANY AWAITS YOUR COMMAND</div>
+    <div class="crosshair" id="crosshair"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
